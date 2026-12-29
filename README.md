@@ -2,6 +2,12 @@
 
 Realistic computer voices for learning Mandarin. List made December 29, 2026.
 
+## Listen
+
+Download [Listen.html](Listen.html) (open it here, then use the download button) and open it in a browser. It has 32 clips to compare, with pinyin, English and a slow-down control. GitHub shows only the code, so it has to be downloaded to play.
+
+The MiniMax and ElevenLabs clips are samples those companies published, and belong to them.
+
 ## Models
 
 | Model | Good for | Cost | Try it |
